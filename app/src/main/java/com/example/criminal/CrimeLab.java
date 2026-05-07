@@ -1,5 +1,7 @@
 package com.example.criminal;
 import android.content.Context;
+import android.util.Log;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
@@ -32,7 +34,7 @@ public class CrimeLab {
 
     public Crime getCrime(UUID id) {
         for(Crime crime : mCrimes) {
-            if(crime.getmId() == id) {
+            if(crime.getmId().equals(id)) {
                 return crime;
             }
         }
