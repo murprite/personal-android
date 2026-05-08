@@ -17,8 +17,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".CrimeActivity"/>
+        <activity android:name=".CrimeActivity"
+            android:parentActivityName=".CrimeListActivity">
+        </activity>
     </application>
 
 </manifest>
